@@ -1,0 +1,6 @@
+{
+  "name": "Nutrition Bank",
+  "description": "Premium science-backed personalized wellness plans, high-protein supplements, and premium meal replacements for long-term health and vitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
